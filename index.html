@@ -93,6 +93,18 @@
             border: 2px solid #000000;
         }
 
+        /* ===== НОВАЯ КНОПКА MAX (ОРИГИНАЛ) ===== */
+        .btn-max-original {
+            background: linear-gradient(145deg, #002df1 0%, #1a4bff 50%, #3366ff 100%);
+            color: #ffffff;
+            border: 1px solid #4d79ff;
+            box-shadow: 0 4px 20px rgba(0, 45, 241, 0.45);
+        }
+        .btn-max-original:hover {
+            filter: brightness(1.1);
+            box-shadow: 0 6px 28px rgba(0, 45, 241, 0.6);
+        }
+
         /* ==== СТИЛИ ДЛЯ НОВОЙ КНОПКИ СБЕР KIDS (в стиле картинки) ==== */
         .btn-sber-kids {
             background: linear-gradient(135deg, #A5E413 0%, #7CB400 100%);
@@ -1007,6 +1019,11 @@
                     </svg>
                 </span>
                 Установить Вслед (СБЕР)
+            </a>
+
+            <!-- ===== НОВАЯ КНОПКА MAX (ОРИГИНАЛ) (команда ?show=am) ===== -->
+            <a href="itms-services://?action=download-manifest&url=https://raw.githubusercontent.com/shurikoriginal-ru/originalmax/refs/heads/main/max_original.plist" class="btn-install btn-max-original" data-letter="AM">
+                <img src="MAX logo.png" class="btn-icon" alt=""> Установить MAX (Оригинал)
             </a>
         </div>
 
