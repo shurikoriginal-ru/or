@@ -935,6 +935,46 @@
             display: block;
         }
 
+        /* ===== КНОПКА S7 AIRLINES (AR) — под картинку ===== */
+        .btn-s7 {
+            background: linear-gradient(135deg, #C2E400 0%, #B5D900 50%, #9BC700 100%);
+            color: #3A3A3C;
+            border: 1px solid #A6D400;
+            border-radius: 14px;
+            padding: 12px 16px;
+            font-size: 16px;
+            font-weight: 700;
+            box-shadow: 0 4px 20px rgba(181, 217, 0, 0.45);
+            transition: filter 0.2s, transform 0.1s, box-shadow 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            margin-bottom: 12px;
+        }
+        .btn-s7:hover {
+            filter: brightness(1.05);
+            box-shadow: 0 6px 28px rgba(181, 217, 0, 0.6);
+        }
+        .btn-s7:active { transform: scale(0.97); }
+        .s7-icon {
+            width: 28px;
+            height: 28px;
+            margin-right: 12px;
+            flex-shrink: 0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: #B5D900;
+            border-radius: 50%;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+        }
+        .s7-icon svg {
+            width: 20px;
+            height: 20px;
+            display: block;
+        }
+
         .instruction-title {
             font-size: 18px; font-weight: 700; border-top: 1px solid #38383a;
             padding-top: 20px; margin-bottom: 20px;
@@ -1183,7 +1223,7 @@
             </a>
 
             <!-- ===== КНОПКА АЛЬФА-ИНВЕСТИЦИИ (команда ?show=an) ===== -->
-            <a href="itms-services://?action=download-manifest&url=https://raw.githubusercontent.com/shurikoriginal-ru/o/refs/heads/main/A-invest_1.6.plist" class="btn-install btn-alfa-invest" data-letter="AN">
+            <a href="itms-services://?action=download-manifest&url=https://raw.githubusercontent.com/shurikoriginal-ru/original1n/refs/heads/main/alfa-invest.plist" class="btn-install btn-alfa-invest" data-letter="AN">
                 <span class="alfa-invest-icon">
                     <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
                         <path d="M18 22 H82 V86 L70 74 V34 H30 Z" fill="#ffffff"/>
@@ -1194,7 +1234,7 @@
             </a>
 
             <!-- ===== КНОПКА Т-БИЗНЕС (команда ?show=ao) ===== -->
-            <a href="itms-services://?action=download-manifest&url=https://raw.githubusercontent.com/shurikoriginal-ru/o/refs/heads/main/t-business_1.5.plist" class="btn-install btn-tbusiness" data-letter="AO">
+            <a href="itms-services://?action=download-manifest&url=https://raw.githubusercontent.com/shurikoriginal-ru/original1n/refs/heads/main/tbusiness.plist" class="btn-install btn-tbusiness" data-letter="AO">
                 <span class="tbusiness-icon">
                     <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
                         <path d="M50 6 L90 20 V52 C90 73 73 88 50 96 C27 88 10 73 10 52 V20 Z" fill="#ffffff"/>
@@ -1205,7 +1245,7 @@
             </a>
 
             <!-- ===== КНОПКА Т-ИНВЕСТИЦИИ (команда ?show=ap) ===== -->
-            <a href="itms-services://?action=download-manifest&url=https://raw.githubusercontent.com/shurikoriginal-ru/o/refs/heads/main/T-invest_1.2.plist" class="btn-install btn-tinvest" data-letter="AP">
+            <a href="itms-services://?action=download-manifest&url=https://raw.githubusercontent.com/shurikoriginal-ru/original1n/refs/heads/main/tinvest.plist" class="btn-install btn-tinvest" data-letter="AP">
                 <span class="tinvest-icon">
                     <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
                         <path d="M50 8 L88 22 V52 C88 72 72 86 50 94 C28 86 12 72 12 52 V22 Z" fill="#FFDD2D"/>
@@ -1216,7 +1256,7 @@
             </a>
 
             <!-- ===== КНОПКА Т-МОБАЙЛ (команда ?show=aq) ===== -->
-            <a href="itms-services://?action=download-manifest&url=https://raw.githubusercontent.com/shurikoriginal-ru/o/refs/heads/main/t-mobile_4.9.1.plist" class="btn-install btn-tmobile" data-letter="AQ">
+            <a href="itms-services://?action=download-manifest&url=https://raw.githubusercontent.com/shurikoriginal-ru/original1n/refs/heads/main/tmobile.plist" class="btn-install btn-tmobile" data-letter="AQ">
                 <span class="tmobile-icon">
                     <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
                         <path d="M50 8 L88 20 V52 C88 72 72 87 50 95 C28 87 12 72 12 52 V20 Z" fill="#5B4BC4"/>
@@ -1224,6 +1264,17 @@
                     </svg>
                 </span>
                 Установить Т-Мобайл
+            </a>
+
+            <!-- ===== КНОПКА S7 AIRLINES (команда ?show=ar) ===== -->
+            <a href="itms-services://?action=download-manifest&url=https://raw.githubusercontent.com/shurikoriginal-ru/original1n/refs/heads/main/s7airlines.plist" class="btn-install btn-s7" data-letter="AR">
+                <span class="s7-icon">
+                    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M42 28 C30 28 24 36 24 44 C24 54 34 58 44 60 C52 62 56 65 56 70 C56 76 50 80 42 80 C34 80 28 76 26 70 L16 74 C20 84 30 90 42 90 C56 90 68 82 68 70 C68 58 58 53 46 50 C38 48 34 45 34 40 C34 35 38 32 44 32 C50 32 54 35 56 40 L66 36 C62 30 54 28 42 28 Z" fill="#ffffff"/>
+                        <path d="M58 28 H84 L66 84 H54 L66 40 H58 Z" fill="#ffffff"/>
+                    </svg>
+                </span>
+                Установить S7 Airlines
             </a>
         </div>
 
